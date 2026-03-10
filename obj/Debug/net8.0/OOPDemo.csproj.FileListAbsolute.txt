@@ -1,0 +1,14 @@
+/Users/mamc1998/OOP/bin/Debug/net8.0/OOPDemo
+/Users/mamc1998/OOP/bin/Debug/net8.0/OOPDemo.deps.json
+/Users/mamc1998/OOP/bin/Debug/net8.0/OOPDemo.runtimeconfig.json
+/Users/mamc1998/OOP/bin/Debug/net8.0/OOPDemo.dll
+/Users/mamc1998/OOP/bin/Debug/net8.0/OOPDemo.pdb
+/Users/mamc1998/OOP/obj/Debug/net8.0/OOPDemo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mamc1998/OOP/obj/Debug/net8.0/OOPDemo.AssemblyInfoInputs.cache
+/Users/mamc1998/OOP/obj/Debug/net8.0/OOPDemo.AssemblyInfo.cs
+/Users/mamc1998/OOP/obj/Debug/net8.0/OOPDemo.csproj.CoreCompileInputs.cache
+/Users/mamc1998/OOP/obj/Debug/net8.0/OOPDemo.dll
+/Users/mamc1998/OOP/obj/Debug/net8.0/refint/OOPDemo.dll
+/Users/mamc1998/OOP/obj/Debug/net8.0/OOPDemo.pdb
+/Users/mamc1998/OOP/obj/Debug/net8.0/OOPDemo.genruntimeconfig.cache
+/Users/mamc1998/OOP/obj/Debug/net8.0/ref/OOPDemo.dll
